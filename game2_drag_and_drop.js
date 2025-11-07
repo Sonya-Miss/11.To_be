@@ -2,7 +2,7 @@
 
 // --- ДАНІ ДЛЯ ГРИ 1.1 та 1.2 ---
 const dragAndDropPuzzlesData = [
-    { correctWord: "I", image: "./Pictures/я.jpg", draggableWord: "I" },
+    { correctWord: "I", image: "./Pictures/Я.jpg", draggableWord: "I" },
     { correctWord: "You", image: "./Pictures/ви.jpg", draggableWord: "You" },
     { correctWord: "He", image: "./Pictures/він.jpg", draggableWord: "He" },
     { correctWord: "She", image: "./Pictures/вона.jpg", draggableWord: "She" },

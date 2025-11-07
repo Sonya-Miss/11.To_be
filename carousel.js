@@ -1,6 +1,6 @@
 // Зображення для каруселі
 const carouselImages = [
-    { src: "./Pictures/i.jpg", alt: "I" },
+    { src: "./Pictures/I.jpg", alt: "I" },
     { src: "./Pictures/you.jpg", alt: "You" },
     { src: "./Pictures/we.jpg", alt: "We" },
     { src: "./Pictures/they.jpg", alt: "They" },
